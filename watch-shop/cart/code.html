@@ -1,0 +1,200 @@
+<!DOCTYPE html>
+
+<html class="dark" lang="en"><head>
+<meta charset="utf-8"/>
+<meta content="width=device-width, initial-scale=1.0" name="viewport"/>
+<title>Luxury Watch Cart | HOROLOGE</title>
+<script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+<link href="https://fonts.googleapis.com/css2?family=Noto+Serif:wght@400;700&amp;family=Noto+Sans:wght@400;500;700&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<script id="tailwind-config">
+        tailwind.config = {
+            darkMode: "class",
+            theme: {
+                extend: {
+                    colors: {
+                        "primary": "#eebd2b",
+                        "background-light": "#f8f7f6",
+                        "background-dark": "#221d10",
+                    },
+                    fontFamily: {
+                        "display": ["Noto Serif", "serif"],
+                        "sans": ["Noto Sans", "sans-serif"]
+                    },
+                    borderRadius: {
+                        "DEFAULT": "0.125rem",
+                        "lg": "0.25rem",
+                        "xl": "0.5rem",
+                        "full": "0.75rem"
+                    },
+                },
+            },
+        }
+    </script>
+<style>
+        body {
+            font-family: 'Noto Sans', sans-serif;
+        }
+        h1, h2, h3, .font-display {
+            font-family: 'Noto Serif', serif;
+        }
+    </style>
+</head>
+<body class="bg-background-light dark:bg-background-dark text-slate-900 dark:text-slate-100 min-h-screen">
+<div class="relative flex h-auto min-h-screen w-full flex-col overflow-x-hidden">
+<div class="layout-container flex h-full grow flex-col">
+<!-- Top Navigation Bar -->
+<header class="flex items-center justify-between whitespace-nowrap border-b border-solid border-primary/20 px-6 md:px-20 py-6">
+<div class="flex items-center gap-4">
+<div class="text-primary">
+<span class="material-symbols-outlined text-3xl">watch</span>
+</div>
+<h2 class="text-slate-900 dark:text-slate-100 text-xl font-bold leading-tight tracking-widest font-display">HOROLOGE</h2>
+</div>
+<div class="flex flex-1 justify-end gap-8">
+<div class="hidden md:flex items-center gap-9">
+<a class="text-slate-700 dark:text-slate-300 text-sm font-medium hover:text-primary transition-colors" href="#">Collections</a>
+<a class="text-slate-700 dark:text-slate-300 text-sm font-medium hover:text-primary transition-colors" href="#">New Arrivals</a>
+<a class="text-slate-700 dark:text-slate-300 text-sm font-medium hover:text-primary transition-colors" href="#">Heritage</a>
+</div>
+<div class="flex items-center gap-4">
+<button class="flex items-center justify-center rounded-lg h-10 w-10 bg-primary/10 text-primary hover:bg-primary/20 transition-colors">
+<span class="material-symbols-outlined">search</span>
+</button>
+<button class="relative flex items-center justify-center rounded-lg h-10 w-10 bg-primary text-background-dark hover:opacity-90 transition-opacity">
+<span class="material-symbols-outlined">shopping_bag</span>
+<span class="absolute -top-1 -right-1 bg-red-600 text-white text-[10px] font-bold px-1.5 py-0.5 rounded-full">2</span>
+</button>
+</div>
+</div>
+</header>
+<main class="flex-1 px-6 md:px-20 py-12">
+<div class="max-w-6xl mx-auto">
+<h1 class="text-slate-900 dark:text-slate-100 text-4xl font-bold mb-10 font-display">Your Selection</h1>
+<div class="grid grid-cols-1 lg:grid-cols-3 gap-12">
+<!-- Cart Items List -->
+<div class="lg:col-span-2 space-y-8">
+<!-- Item 1 -->
+<div class="flex flex-col sm:flex-row items-start sm:items-center gap-6 p-6 border border-primary/10 rounded-xl bg-primary/5">
+<div class="bg-center bg-no-repeat aspect-square bg-cover rounded-lg size-32 border border-primary/20 shrink-0" data-alt="Luxury steel sports watch with blue dial" style='background-image: url("https://lh3.googleusercontent.com/aida-public/AB6AXuDthQGE2ETRaH_uaq663zN-63cOs5dS5qpRbc6MZnzVcZaE_RQxuT9uJU8k8s0uF0m80LLC-83EnpT6ddf2HxYafU2ZBBidjOmc6-WeQHvPoaDTfm8YRX-zs26kNLlijl8tzitjVwYyl5aDWVtEtrmgoaM7_2bBll1kerIRdIgGrR4Oj3DnxZe_UjqpcCl4BC_adxsO358fHpS_vjqrBEGfoTJXrRmaOcwl7kgZffQRyR6PLrKexYf3K2xi6p3Nb5rm8Xtb-9UR9Nb-");'>
+</div>
+<div class="flex-1">
+<div class="flex justify-between items-start">
+<div>
+<h3 class="text-slate-900 dark:text-slate-100 text-xl font-bold font-display">Patek Philippe Nautilus 5711</h3>
+<p class="text-slate-500 dark:text-primary/70 text-sm mt-1">Steel case, automatic movement, 40mm</p>
+</div>
+<button class="text-slate-400 hover:text-red-500 transition-colors">
+<span class="material-symbols-outlined">delete</span>
+</button>
+</div>
+<div class="flex items-center justify-between mt-6">
+<div class="flex items-center gap-3 bg-background-light dark:bg-background-dark border border-primary/20 rounded-lg p-1">
+<button class="flex h-8 w-8 items-center justify-center rounded bg-primary/10 text-primary hover:bg-primary/20">-</button>
+<span class="w-6 text-center font-bold">1</span>
+<button class="flex h-8 w-8 items-center justify-center rounded bg-primary text-background-dark hover:opacity-90">+</button>
+</div>
+<p class="text-slate-900 dark:text-slate-100 font-bold text-lg font-display">$124,500.00</p>
+</div>
+</div>
+</div>
+<!-- Item 2 -->
+<div class="flex flex-col sm:flex-row items-start sm:items-center gap-6 p-6 border border-primary/10 rounded-xl bg-primary/5">
+<div class="bg-center bg-no-repeat aspect-square bg-cover rounded-lg size-32 border border-primary/20 shrink-0" data-alt="Classic chronograph watch with white panda dial" style='background-image: url("https://lh3.googleusercontent.com/aida-public/AB6AXuAp5JdJ6-J1I9kfwbxtBUbjQykByOLuVWzL4Ys8cKVuboBIMX4Q4QIv66O9k6wqdRUMRS6OL9MA6SK1nkvFv-KbOva_747jk2Rm2FsHtMxHAT-aEfa2m86yI2QFz7fHYz6ihaPirMxft6S1zBuKOxU2T6-k-9LguVvI-1QJ2FbkpDf20qrhEVXKZwLml5IpbgOr7e9vp_x5JUhG72Bb6DcMnm-yGiBMtMxfvq6CCCBIT-Wj5NMcJEvCOQ_8snv24-NIKJXIwVaKtyEu");'>
+</div>
+<div class="flex-1">
+<div class="flex justify-between items-start">
+<div>
+<h3 class="text-slate-900 dark:text-slate-100 text-xl font-bold font-display">Rolex Daytona 'Panda'</h3>
+<p class="text-slate-500 dark:text-primary/70 text-sm mt-1">Oystersteel, Cerachrom bezel, 40mm</p>
+</div>
+<button class="text-slate-400 hover:text-red-500 transition-colors">
+<span class="material-symbols-outlined">delete</span>
+</button>
+</div>
+<div class="flex items-center justify-between mt-6">
+<div class="flex items-center gap-3 bg-background-light dark:bg-background-dark border border-primary/20 rounded-lg p-1">
+<button class="flex h-8 w-8 items-center justify-center rounded bg-primary/10 text-primary hover:bg-primary/20">-</button>
+<span class="w-6 text-center font-bold">1</span>
+<button class="flex h-8 w-8 items-center justify-center rounded bg-primary text-background-dark hover:opacity-90">+</button>
+</div>
+<p class="text-slate-900 dark:text-slate-100 font-bold text-lg font-display">$48,200.00</p>
+</div>
+</div>
+</div>
+<div class="pt-4">
+<a class="inline-flex items-center gap-2 text-primary hover:underline font-medium" href="#">
+<span class="material-symbols-outlined text-sm">arrow_back</span>
+                                    Continue Shopping
+                                </a>
+</div>
+</div>
+<!-- Order Summary -->
+<div class="lg:col-span-1">
+<div class="sticky top-8 bg-primary/5 border border-primary/20 rounded-xl p-8">
+<h3 class="text-slate-900 dark:text-slate-100 text-2xl font-bold mb-6 font-display">Order Summary</h3>
+<div class="space-y-4 mb-8">
+<div class="flex justify-between text-slate-600 dark:text-slate-400">
+<span>Subtotal</span>
+<span>$172,700.00</span>
+</div>
+<div class="flex justify-between text-slate-600 dark:text-slate-400">
+<span>Insured Shipping</span>
+<span class="text-primary font-medium">Complimentary</span>
+</div>
+<div class="flex justify-between text-slate-600 dark:text-slate-400">
+<span>Estimated Tax</span>
+<span>$13,816.00</span>
+</div>
+<div class="border-t border-primary/20 pt-4 flex justify-between items-end">
+<span class="text-slate-900 dark:text-slate-100 font-bold text-lg">Total</span>
+<div class="text-right">
+<p class="text-2xl font-bold text-primary font-display">$186,516.00</p>
+<p class="text-[10px] text-slate-500 uppercase tracking-widest mt-1">VAT Included</p>
+</div>
+</div>
+</div>
+<div class="space-y-4">
+<button class="w-full bg-primary text-background-dark font-bold py-4 rounded-lg flex items-center justify-center gap-2 hover:opacity-90 transition-opacity uppercase tracking-widest text-sm">
+<span class="material-symbols-outlined">lock</span>
+                                        Secure Checkout
+                                    </button>
+<div class="flex items-center justify-center gap-4 text-slate-400">
+<span class="material-symbols-outlined text-xl">credit_card</span>
+<span class="material-symbols-outlined text-xl">account_balance</span>
+<span class="material-symbols-outlined text-xl">wallet</span>
+</div>
+</div>
+<div class="mt-8 pt-8 border-t border-primary/10">
+<div class="flex gap-4 items-center">
+<span class="material-symbols-outlined text-primary">verified_user</span>
+<div>
+<p class="text-xs font-bold uppercase tracking-wider">Authenticity Guaranteed</p>
+<p class="text-xs text-slate-500">Each timepiece undergoes rigorous inspection by our certified master watchmakers.</p>
+</div>
+</div>
+</div>
+</div>
+</div>
+</div>
+</div>
+</main>
+<footer class="border-t border-primary/10 px-6 md:px-20 py-10 mt-auto">
+<div class="max-w-6xl mx-auto flex flex-col md:flex-row justify-between items-center gap-6">
+<div class="flex items-center gap-2">
+<span class="material-symbols-outlined text-primary">watch</span>
+<span class="text-sm font-bold tracking-widest font-display">HOROLOGE GENÈVE</span>
+</div>
+<div class="flex gap-8 text-xs uppercase tracking-widest text-slate-500">
+<a class="hover:text-primary transition-colors" href="#">Privacy</a>
+<a class="hover:text-primary transition-colors" href="#">Terms</a>
+<a class="hover:text-primary transition-colors" href="#">Shipping</a>
+<a class="hover:text-primary transition-colors" href="#">Contact</a>
+</div>
+<p class="text-xs text-slate-500">© 2024 Horologe S.A. All rights reserved.</p>
+</div>
+</footer>
+</div>
+</div>
+</body></html>
